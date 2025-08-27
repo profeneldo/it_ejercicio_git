@@ -1,5 +1,5 @@
 :root{
-    --fondo_header: cornflowerblue ;
+    --fondo_header: rgb(28, 223, 48) ;
     --color_header: aqua;
 
     --fondo_titulo: #0a33ed;
@@ -34,13 +34,13 @@ body {
 }
 
 header {
-    background-color: cornflowerblue;
-    color: aqua;
+    background-color: rgb(15, 228, 125);
+    color: rgb(237, 238, 238);
     text-align: center;
 }
 
 .titulosuperior{
-    background-color:  #0a33ed;
+    background-color:  #10db57;
     padding: 10px;
     letter-spacing: 5px;
 
@@ -50,7 +50,7 @@ header {
 
 .titulocentro {
     color: white;
-    font-family: 'Rubik', sans-serif;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
     font-size: 40px;
     margin: 26px;  
     word-spacing: 8px;
@@ -60,7 +60,7 @@ header {
 
 .tituloinferior{
     font-size: 20px;
-    background-color: #0db7f7;
+    background-color: #11cb6b;
     color: white;
     text-align: right;
     padding: 10px;
